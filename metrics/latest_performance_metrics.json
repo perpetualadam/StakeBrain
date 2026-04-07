@@ -1,0 +1,47 @@
+{
+  "collection_timestamp": "2025-10-19T20:36:43.334913",
+  "data_metrics": {
+    "total_metrics": {
+      "total_fixtures": 102720,
+      "github_fixtures": 88926,
+      "upcoming_fixtures": 2654,
+      "github_percentage": 86.57126168224299
+    },
+    "sport_metrics": {
+      "tennis": {
+        "total_fixtures": 89842,
+        "github_fixtures": 83872,
+        "upcoming_fixtures": 49,
+        "last_year_fixtures": 6589,
+        "github_percentage": 93.35500100175864
+      },
+      "soccer": {
+        "total_fixtures": 12878,
+        "github_fixtures": 5054,
+        "upcoming_fixtures": 2605,
+        "last_year_fixtures": 6223,
+        "github_percentage": 39.24522441372884
+      }
+    }
+  },
+  "prediction_metrics": {
+    "tennis": {
+      "model_file_exists": true,
+      "model_trained": true,
+      "players_rated": 554,
+      "last_training_date": "2025-10-19T20:29:29.873683"
+    },
+    "soccer": {
+      "model_file_exists": true,
+      "model_trained": true,
+      "teams_rated": 232,
+      "last_training_date": "2025-10-19T20:29:38.364728"
+    }
+  },
+  "system_health": {
+    "database_size_mb": 48.1,
+    "recent_fixtures_24h": 88926,
+    "scheduler_active": true,
+    "last_check_time": "2025-10-19T20:36:43.334889"
+  }
+}

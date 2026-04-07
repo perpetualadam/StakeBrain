@@ -1,0 +1,121 @@
+# ============================================================================
+# STAKEBRAIN DEPENDENCY MANAGEMENT
+# ============================================================================
+# Organized into stages for efficient loading and resource management
+# Use: pip install -r requirements.txt (for all dependencies)
+#      pip install -r requirements-core.txt (for minimal setup)
+#      pip install -r requirements-dev.txt (for development)
+
+# ============================================================================
+# STAGE 1: CORE SYSTEM DEPENDENCIES (Always Required)
+# ============================================================================
+# Essential for basic system operation - loaded first
+
+# Configuration & Logging
+PyYAML>=6.0
+python-dotenv>=1.0.0
+
+# Time & Date Handling
+pytz>=2023.3
+python-dateutil>=2.8.0
+
+# Basic HTTP & Web
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Data Validation
+pydantic>=2.4.0
+
+# ============================================================================
+# STAGE 2: DATA & DATABASE DEPENDENCIES (Core Functionality)
+# ============================================================================
+# Required for data storage and basic operations
+
+# Core Data Processing (Heavy - Lazy Load)
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Scheduling & Automation
+APScheduler>=3.10.0
+
+# ============================================================================
+# STAGE 3: ANALYSIS & PREDICTION DEPENDENCIES (Model Operations)
+# ============================================================================
+# Machine learning and statistical analysis - loaded when needed
+
+# Machine Learning (Heavy - Lazy Load)
+scikit-learn>=1.3.0
+scipy>=1.10.0
+
+# Statistical Analysis (Optional - Lazy Load)
+statsmodels>=0.14.0
+
+# ============================================================================
+# STAGE 4: DASHBOARD & VISUALIZATION (UI Components)
+# ============================================================================
+# Web interface and visualization - loaded only for dashboard mode
+
+# Web Dashboard (Heavy - Lazy Load)
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# PDF Generation (Dashboard Export)
+reportlab>=4.0.0
+
+# ============================================================================
+# STAGE 5: DATA COLLECTION DEPENDENCIES (Scraping & APIs)
+# ============================================================================
+# External data sources - loaded only when collecting data
+
+# Advanced Web Scraping (Heavy - Conditional Load)
+selenium>=4.15.0
+fake-useragent>=1.4.0
+
+# Social Media APIs (Optional - Lazy Load)
+tweepy>=4.14.0
+praw>=7.7.0
+python-telegram-bot>=20.0
+
+# Additional HTTP Clients (Optional)
+httpx>=0.25.0
+aiohttp>=3.9.0
+
+# ============================================================================
+# STAGE 6: NLP & SOCIAL MONITORING (Optional Features)
+# ============================================================================
+# Natural language processing - loaded only when using social features
+
+# NLP Processing (Heavy - Lazy Load)
+spacy>=3.7.0
+textblob>=0.17.1
+nltk>=3.8.1
+
+# ============================================================================
+# STAGE 7: ADVANCED FEATURES (Optional)
+# ============================================================================
+# Advanced functionality and optimizations
+
+# Advanced ML (Optional - Lazy Load)
+xgboost>=1.7.0
+
+# Performance Optimization (Optional)
+numba>=0.58.0
+joblib>=1.3.0
+
+# Additional Database Support (Optional)
+psycopg2-binary>=2.9.0
+duckdb>=0.9.0
+
+# File Handling (Optional)
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# Security (Optional)
+cryptography>=41.0.0
+
+# Data Serialization (Optional)
+marshmallow>=3.20.0

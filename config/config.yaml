@@ -1,0 +1,200 @@
+apis:
+  betfair:
+    app_key: your_betfair_app_key_here
+    cert_path: certs/client-2048.crt
+    key_path: certs/client-2048.key
+    password: your_betfair_password_here
+    username: your_betfair_username_here
+  football_data:
+    api_key: cbe31b3f814f418abca61291cb4e5db2
+    base_url: https://api.football-data.org/v4
+    rate_limit: 10
+  odds_api:
+    api_key: your_odds_api_key_here
+    base_url: https://api.the-odds-api.com/v4
+    rate_limit: 500
+  reddit:
+    client_id: your_reddit_client_id_here
+    client_secret: your_reddit_client_secret_here
+    user_agent: StakeBrain/1.0
+  telegram:
+    bot_token: your_telegram_bot_token_here
+    chat_id: your_chat_id_here
+  tennis_api:
+    rate_limit: 60
+    source: manual_collection
+  twitter:
+    bearer_token: your_twitter_bearer_token_here
+    rate_limit_buffer: 10
+automation:
+  bet_check_interval: 300
+  data_collection_interval: 3600
+  enabled: true
+  model_update_interval: 86400
+  greyhound_data_update_interval: 86400  # Daily updates
+  schedules:
+    data_collection:
+    - 06:00
+    - '12:00'
+    - '18:00'
+    model_training:
+    - 02:00
+    greyhound_data_update:
+    - 03:00  # 3:00 AM daily
+    social_monitoring: continuous
+betting:
+  bankroll: 1000.0
+  kelly_fraction: 0.25
+  max_daily_stakes: 10
+  max_odds: 10.0
+  max_stake_pct: 0.05
+  min_edge: 0.05
+  min_odds: 1.5
+  stake_strategy: kelly
+dashboard:
+  auto_refresh: true
+  auto_refresh_interval: 30
+  host: localhost
+  port: 8501
+  show_debug: false
+data_collection:
+  enabled: true
+  interval_minutes: 60
+  max_retries: 3
+  timeout_seconds: 30
+database:
+  path: data/stakebrain_production.db
+  type: sqlite
+features:
+  feature_selection: true
+  greyhound:
+    include_splits: true
+    include_trainer: true
+    include_weight: true
+  lookback_days: 30
+  min_sample_size: 20
+  soccer:
+    include_cards: true
+    include_corners: true
+    include_possession: false
+    include_xg: true
+  tennis:
+    include_break_points: true
+    include_fatigue: true
+    include_serve_stats: true
+logging:
+  backup_count: 5
+  file: logs/stakebrain.log
+  format: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+  level: INFO
+  max_size: 10MB
+models:
+  greyhound:
+    bradley_terry_weight: 0.5
+    form_races: 5
+    form_weight: 0.3
+    retrain_days: 3
+    trap_weight: 0.2
+  soccer:
+    elo_weight: 0.3
+    home_advantage: 0.3
+    min_matches: 10
+    poisson_weight: 0.4
+    retrain_days: 7
+    xg_weight: 0.3
+  tennis:
+    elo_weight: 0.6
+    fatigue_weight: 0.2
+    retrain_days: 7
+    surface_factors:
+      clay: 0.9
+      grass: 1.1
+      hard: 1.0
+    surface_weight: 0.2
+nlp:
+  entity_confidence_threshold: 0.8
+  max_entities_per_signal: 10
+  sentiment_threshold: 0.1
+risk:
+  max_correlation: 0.7
+  max_exposure_per_event: 0.05
+  stop_loss_threshold: 0.15
+scraping:
+  betfair:
+    delay: 0.5
+    enabled: true
+  flashscore:
+    delay: 1.5
+    enabled: true
+  max_retries: 3
+  oddsportal:
+    delay: 2.0
+    enabled: true
+  proxy_enabled: false
+  request_delay: 1.0
+  timeout: 30
+  user_agents_rotation: true
+signal_scoring:
+  credibility_weight: 0.25
+  impact_weight: 0.3
+  market_relevance_weight: 0.15
+  max_signal_age_hours: 72
+  risk_adjustment_weight: 0.1
+  time_decay_hours: 24
+  timeliness_weight: 0.2
+social:
+  keywords:
+    injury:
+    - injured
+    - injury
+    - out
+    - doubt
+    - ruled out
+    lineup:
+    - lineup
+    - starting XI
+    - team news
+    - squad
+    weather:
+    - rain
+    - wind
+    - conditions
+    - postponed
+  reddit_enabled: true
+  sentiment_threshold: 0.5
+  telegram_enabled: false
+  twitter_enabled: true
+  update_frequency: 300
+social_monitoring:
+  enabled: true
+  max_workers: 3
+  monitoring_interval_minutes: 15
+  reddit:
+    enabled: true
+    max_posts_per_subreddit: 50
+    max_requests_per_hour: 60
+    min_comments: 5
+    min_score: 10
+    rate_limit_delay: 2.0
+  telegram:
+    enabled: false
+    max_requests_per_hour: 50
+    rate_limit_delay: 1.0
+  twitter:
+    enabled: true
+    max_requests_per_hour: 100
+    max_tweets_per_search: 100
+    min_followers: 1000
+    rate_limit_delay: 1.0
+    verified_only: false
+tracking:
+  alerts:
+    max_drawdown: 0.1
+    min_roi: -0.05
+  metrics:
+  - roi
+  - yield
+  - hit_rate
+  - brier_score
+  - kelly_performance
+  - max_drawdown

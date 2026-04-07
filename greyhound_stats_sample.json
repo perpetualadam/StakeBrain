@@ -1,0 +1,95 @@
+{
+  "name": "Sample Greyhound",
+  "profile_url": "https://example.com/greyhound/sample",
+  "speed_ratings": {
+    "480": 76.5,
+    "500": 74.2,
+    "525": 71.8,
+    "550": 69.5
+  },
+  "weight_data": {
+    "current_weight": 32.1,
+    "avg_weight": 32.4,
+    "weight_range": {
+      "min": 31.5,
+      "max": 33.2
+    }
+  },
+  "going_performance": {
+    "fast": {
+      "wins": 4,
+      "places": 2,
+      "runs": 12,
+      "win_rate": 0.333,
+      "place_rate": 0.5
+    },
+    "good": {
+      "wins": 2,
+      "places": 4,
+      "runs": 14,
+      "win_rate": 0.143,
+      "place_rate": 0.429
+    },
+    "slow": {
+      "wins": 1,
+      "places": 1,
+      "runs": 6,
+      "win_rate": 0.167,
+      "place_rate": 0.333
+    }
+  },
+  "distance_performance": {
+    "480": {
+      "wins": 2,
+      "places": 1,
+      "runs": 8,
+      "win_rate": 0.25,
+      "place_rate": 0.375
+    },
+    "500": {
+      "wins": 3,
+      "places": 3,
+      "runs": 12,
+      "win_rate": 0.25,
+      "place_rate": 0.5
+    },
+    "525": {
+      "wins": 2,
+      "places": 3,
+      "runs": 12,
+      "win_rate": 0.167,
+      "place_rate": 0.417
+    }
+  },
+  "recent_form": [
+    {
+      "date": "14/10/2024",
+      "position": 2,
+      "time": 29.85
+    },
+    {
+      "date": "10/10/2024",
+      "position": 1,
+      "time": 29.72
+    },
+    {
+      "date": "06/10/2024",
+      "position": 4,
+      "time": 30.12
+    },
+    {
+      "date": "02/10/2024",
+      "position": 3,
+      "time": 29.95
+    }
+  ],
+  "career_stats": {
+    "total_wins": 7,
+    "total_places": 7,
+    "total_runs": 32,
+    "win_rate": 0.219,
+    "place_rate": 0.438,
+    "total_earnings": 12450
+  },
+  "scraped_at": 1760481505.7558854
+}

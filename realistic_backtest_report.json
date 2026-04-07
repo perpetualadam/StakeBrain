@@ -1,0 +1,67 @@
+{
+  "simulation_results": {
+    "total_bets": 1000,
+    "wins": 565,
+    "losses": 435,
+    "win_rate": 0.565,
+    "total_staked": 74014.88334621055,
+    "total_profit": 2801.1974534187093,
+    "roi": 3.784640773283238,
+    "initial_bankroll": 1000.0,
+    "final_bankroll": 3801.1974534187184,
+    "total_return": 280.1197453418718,
+    "sharpe_ratio": 1.1309297492721841,
+    "max_drawdown": 45.476785245630786,
+    "avg_odds": 1.91,
+    "avg_stake_pct": 0.02
+  },
+  "tennis_analysis": {
+    "sport": "tennis",
+    "expected_win_rate": 0.56,
+    "expected_roi": 4.5,
+    "expected_sharpe": 0.8,
+    "expected_max_drawdown": 15.0,
+    "market_efficiency": "Medium",
+    "data_quality": "High",
+    "prediction_difficulty": "Medium",
+    "recommended_bankroll_pct": 1.5
+  },
+  "soccer_analysis": {
+    "sport": "soccer",
+    "expected_win_rate": 0.54,
+    "expected_roi": 3.2,
+    "expected_sharpe": 0.6,
+    "expected_max_drawdown": 20.0,
+    "market_efficiency": "High",
+    "data_quality": "High",
+    "prediction_difficulty": "High",
+    "recommended_bankroll_pct": 1.0
+  },
+  "recommendations": {
+    "bankroll_management": {
+      "starting_bankroll": 1000,
+      "max_bet_size": "2% of bankroll",
+      "stop_loss": "20% drawdown",
+      "profit_taking": "Withdraw 50% of profits monthly"
+    },
+    "model_validation": {
+      "paper_trading_period": "3 months minimum",
+      "minimum_sample_size": "100 bets per sport",
+      "required_win_rate": "53% minimum",
+      "required_roi": "2% minimum"
+    },
+    "risk_management": {
+      "diversification": "Max 60% in any single sport",
+      "correlation_limit": "Avoid correlated bets",
+      "variance_control": "Track rolling volatility",
+      "emotional_control": "Stick to system, avoid tilt"
+    },
+    "data_quality": {
+      "freshness_check": "Data < 24 hours old",
+      "source_validation": "Multiple data sources",
+      "anomaly_detection": "Flag unusual odds movements",
+      "backup_systems": "Redundant data collection"
+    }
+  },
+  "generated_date": "2025-10-14T21:49:10.990100"
+}

@@ -1,0 +1,2 @@
+timestamp,total_fixtures,github_fixtures,github_percentage,upcoming_fixtures,tennis_fixtures,tennis_github_pct,soccer_fixtures,soccer_github_pct,tennis_model_trained,tennis_players_rated,soccer_model_trained,soccer_teams_rated,database_size_mb,recent_fixtures_24h,scheduler_active
+2025-10-19T20:36:43.335061,102720,88926,86.57126168224299,2654,89842,93.35500100175864,12878,39.24522441372884,True,554,True,232,48.1,88926,True

@@ -1,0 +1,16 @@
+# ============================================================================
+# STAKEBRAIN DASHBOARD DEPENDENCIES
+# ============================================================================
+# Additional dependencies required for web dashboard functionality
+# Install with: pip install -r requirements-core.txt -r requirements-dashboard.txt
+
+# Web Dashboard & Visualization
+streamlit>=1.28.0
+plotly>=5.17.0
+
+# PDF Generation (Dashboard Export)
+reportlab>=4.0.0
+
+# Additional visualization (optional)
+matplotlib>=3.7.0
+seaborn>=0.12.0

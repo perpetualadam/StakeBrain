@@ -1,0 +1,10 @@
+# ============================================================================
+# STAKEBRAIN NLP & SOCIAL MONITORING DEPENDENCIES
+# ============================================================================
+# Dependencies for natural language processing and social media monitoring
+# Install with: pip install -r requirements-core.txt -r requirements-nlp.txt
+
+# NLP Processing (Heavy - Load only when needed)
+spacy>=3.7.0
+textblob>=0.17.1
+nltk>=3.8.1

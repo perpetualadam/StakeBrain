@@ -1,0 +1,18 @@
+# ============================================================================
+# STAKEBRAIN DATA COLLECTION DEPENDENCIES
+# ============================================================================
+# Dependencies for web scraping and external data collection
+# Install with: pip install -r requirements-core.txt -r requirements-scraping.txt
+
+# Advanced Web Scraping
+selenium>=4.15.0
+fake-useragent>=1.4.0
+
+# Social Media APIs
+tweepy>=4.14.0
+praw>=7.7.0
+python-telegram-bot>=20.0
+
+# Additional HTTP Clients
+httpx>=0.25.0
+aiohttp>=3.9.0

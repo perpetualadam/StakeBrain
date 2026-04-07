@@ -1,0 +1,65 @@
+{
+  "timestamp": "2025-10-15 18:43:42",
+  "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "dependency_checker": {
+    "startup_time_seconds": 0.08869147300720215,
+    "success": false,
+    "test": "dependency_checker"
+  },
+  "test_staged_initialization": {
+    "minimal": {
+      "startup_time_seconds": 0.0820925235748291,
+      "success": false
+    },
+    "core": {
+      "startup_time_seconds": 0.08440637588500977,
+      "success": false
+    },
+    "dashboard": {
+      "startup_time_seconds": 0.08017992973327637,
+      "success": false
+    }
+  },
+  "memory_usage": {
+    "minimal_mode": {
+      "peak_memory_mb": 0,
+      "avg_memory_mb": 0
+    },
+    "test": "memory_usage"
+  },
+  "import_optimization": {
+    "heavy_imports_time": 1.1673028469085693,
+    "light_imports_time": 0.04583168029785156,
+    "improvement_ratio": 25.469344333929836,
+    "test": "import_optimization"
+  },
+  "requirements_structure": {
+    "requirements-core.txt": {
+      "packages": 14,
+      "exists": true
+    },
+    "requirements-dashboard.txt": {
+      "packages": 5,
+      "exists": true
+    },
+    "requirements-scraping.txt": {
+      "packages": 7,
+      "exists": true
+    },
+    "requirements-nlp.txt": {
+      "packages": 3,
+      "exists": true
+    },
+    "requirements-optional.txt": {
+      "packages": 14,
+      "exists": true
+    },
+    "requirements-dev.txt": {
+      "packages": 11,
+      "exists": true
+    },
+    "total_packages": 54,
+    "test": "requirements_structure"
+  }
+}

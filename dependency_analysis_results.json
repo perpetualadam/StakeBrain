@@ -1,0 +1,368 @@
+{
+  "summary": {
+    "total_requirements": 55,
+    "total_unique_imports": 69,
+    "heavy_imports_count": 8,
+    "duplicate_count": 3,
+    "files_scanned": 120
+  },
+  "categories": {
+    "core_data_ml": [
+      "pandas>=2.0.0",
+      "numpy>=1.24.0",
+      "scikit-learn>=1.3.0",
+      "xgboost>=1.7.0",
+      "scipy>=1.10.0"
+    ],
+    "web_scraping": [
+      "requests>=2.31.0",
+      "beautifulsoup4>=4.12.0",
+      "selenium>=4.15.0",
+      "lxml>=4.9.0",
+      "fake-useragent>=1.4.0"
+    ],
+    "social_apis": [
+      "tweepy>=4.14.0",
+      "praw>=7.7.0"
+    ],
+    "nlp": [
+      "spacy>=3.6.0",
+      "textblob>=0.17.1",
+      "nltk>=3.8.1  # Reddit API",
+      "python-telegram-bot>=20.0",
+      "nltk>=3.8.0",
+      "textblob>=0.17.0",
+      "spacy>=3.7.0"
+    ],
+    "database": [
+      "sqlite3  # Built-in",
+      "sqlalchemy>=2.0.0",
+      "psycopg2-binary>=2.9.0  # PostgreSQL",
+      "duckdb>=0.9.0"
+    ],
+    "scheduling": [
+      "APScheduler>=3.10.0",
+      "schedule>=1.2.0"
+    ],
+    "dashboard": [
+      "streamlit>=1.28.0",
+      "plotly>=5.17.0",
+      "dash>=2.14.0"
+    ],
+    "config_logging": [
+      "PyYAML>=6.0",
+      "python-dotenv>=1.0.0",
+      "loguru>=0.7.0"
+    ],
+    "time_date": [
+      "pytz>=2023.3",
+      "python-dateutil>=2.8.0"
+    ],
+    "math_stats": [
+      "statsmodels>=0.14.0",
+      "sympy>=1.12.0"
+    ],
+    "api_http": [
+      "httpx>=0.25.0",
+      "aiohttp>=3.9.0",
+      "cryptography>=41.0.0"
+    ],
+    "validation": [
+      "pydantic>=2.4.0",
+      "marshmallow>=3.20.0"
+    ],
+    "testing": [
+      "pytest>=7.4.0",
+      "pytest-cov>=4.1.0",
+      "pytest-mock>=3.12.0"
+    ],
+    "development": [
+      "black>=23.9.0",
+      "flake8>=6.1.0",
+      "mypy>=1.6.0",
+      "pre-commit>=3.5.0"
+    ],
+    "jupyter": [
+      "jupyter>=1.0.0",
+      "ipykernel>=6.25.0",
+      "matplotlib>=3.7.0",
+      "seaborn>=0.12.0"
+    ],
+    "performance": [
+      "numba>=0.58.0",
+      "joblib>=1.3.0"
+    ],
+    "file_handling": [
+      "openpyxl>=3.1.0",
+      "xlsxwriter>=3.1.0"
+    ],
+    "security": [],
+    "duplicates": [],
+    "unused": []
+  },
+  "file_imports": {
+    "activate_real_data.py": "{'data', 'sys', 'config', 'pathlib', 'os', 'social_monitor', 'scrapers', 'datetime'}",
+    "analyze_fixtures_data.py": "{'data', 'sys', 'pathlib', 'traceback', 'datetime'}",
+    "analyze_soccer_data.py": "{'data', 'sys', 'config', 'pathlib', 'traceback', 'datetime'}",
+    "backtest_models.py": "{'data', 'sys', 'pathlib', 'pandas', 'pickle', 'typing', 'json', 'numpy', 'datetime'}",
+    "bookmaker_api.py": "{'data', 'sys', 'config', 'pathlib', 'typing', 'time', 'requests', 'logging', 'json', 'datetime'}",
+    "check_database_schema.py": "{'data', 'sys', 'traceback', 'pathlib'}",
+    "check_enhancement_status.py": "{'sys', 'score_collection_system', 'pathlib'}",
+    "check_fixtures_schema.py": "{'data', 'sys', 'pathlib'}",
+    "check_greyhound_tables.py": "{'data', 'sys', 'pathlib'}",
+    "check_model_predictions.py": "{'pickle', 'json', 'pathlib'}",
+    "check_predictions_data.py": "{'data', 'sqlite3', 'datetime'}",
+    "check_soccer_data.py": "{'data', 'sys', 'json', 'pathlib'}",
+    "check_tennis_data.py": "{'data', 'sys', 'json', 'pathlib'}",
+    "check_tennis_status.py": "{'datetime', 'sys', 'data', 'pathlib'}",
+    "clean_fake_fixtures.py": "{'data', 'sys', 'config', 'pathlib', 'traceback', 'datetime'}",
+    "collect_api_data.py": "{'data', 'sys', 'config', 'pathlib', 'time', 'requests', 'json', 'datetime'}",
+    "collect_historical_data.py": "{'data', 'sys', 'csv', 'config', 'pathlib', 'time', 'requests', 'json', 'datetime'}",
+    "create_demo_data.py": "{'data', 'sys', 'config', 'pathlib', 'random', 'logging', 'datetime'}",
+    "create_enhancement_2_opportunities.py": "{'data', 'sys', 'pathlib', 'random', 'datetime'}",
+    "create_value_opportunities.py": "{'data', 'random', 'datetime'}",
+    "data_quality_monitor.py": "{'data', 'sys', 'pathlib', 'pandas', 'typing', 'requests', 'json', 'sqlite3', 'yaml', 'numpy', 'datetime'}",
+    "data_status_check.py": "{'data', 'sys', 'config', 'pathlib', 'os'}",
+    "debug_ballymac_acres.py": "{'bs4', 'time', 'requests'}",
+    "debug_greyhound_search.py": "{'bs4', 'time', 'requests'}",
+    "debug_soccer_api.py": "{'sys', 'config', 'pathlib', 'requests', 'traceback', 'json', 'datetime'}",
+    "demo.py": "{'data', 'sys', 'config', 'pathlib', 'engine', 'traceback', 'datetime'}",
+    "demo_models.py": "{'data', 'sys', 'models', 'config', 'pathlib', 'pandas', 'engine', 'traceback', 'numpy', 'datetime'}",
+    "demo_social_monitor.py": "{'data', 'sys', 'config', 'pathlib', 'engine', 'logging', 'traceback', 'social_monitor', 'datetime'}",
+    "dependency_analysis.py": "{'sys', 'pathlib', 'ast', 'importlib', 'typing', 'os', 'subprocess', 'json'}",
+    "enhanced_odds_collection.py": "{'data', 'sys', 'config', 'pathlib', 'typing', 'time', 'random', 'logging', 'json', 'bookmaker_api', 'datetime'}",
+    "final_real_data_check.py": "{'data', 'sys', 'pathlib'}",
+    "fix_dashboard_predictions.py": "{'data', 'json', 'random', 'datetime'}",
+    "fix_enhancement_2_data.py": "{'data', 'sys', 'pathlib', 'random', 'json', 'datetime'}",
+    "fix_soccer_data.py": "{'data', 'sys', 'config', 'pathlib', 'time', 'requests', 'traceback', 'json', 'datetime'}",
+    "fix_tennis_data_collection.py": "{'data', 'sys', 'config', 'pathlib', 'time', 'random', 'requests', 'json', 'datetime'}",
+    "generate_enhancement_2_predictions.py": "{'data', 'sys', 'pathlib', 'random', 'json', 'datetime'}",
+    "generate_soccer_predictions.py": "{'data', 'sys', 'config', 'pathlib', 'collections', 'math', 'random', 'json', 'datetime'}",
+    "generate_tennis_predictions.py": "{'data', 'sys', 'config', 'pathlib', 'pandas', 'random', 'json', 'datetime'}",
+    "generate_tennis_predictions_and_odds.py": "{'data', 'sys', 'pathlib', 'random', 'json', 'datetime'}",
+    "implement_enhancement_2.py": "{'data', 'sys', 'config', 'pathlib', 'time', 'requests', 'json', 'datetime'}",
+    "investigate_dashboard_fixtures.py": "{'data', 'sqlite3', 'datetime'}",
+    "investigate_dashboard_issue.py": "{'datetime', 'sys', 'data', 'pathlib'}",
+    "investigate_tennis_data.py": "{'data', 'sys', 'pathlib', 'json', 'datetime'}",
+    "main.py": "{'sys', 'argparse', 'config', 'pathlib', 'engine', 'simulation', 'dashboard', 'logging'}",
+    "odds_comparison_system.py": "{'data', 'sys', 'pathlib', 'typing', 'logging', 'json', 'datetime'}",
+    "paper_trading.py": "{'data', 'sys', 'pathlib', 'pandas', 'typing', 'json', 'sqlite3', 'numpy', 'datetime'}",
+    "process_tennis_data.py": "{'data', 'sys', 'csv', 'config', 'pathlib', 'pandas', 'json', 'datetime'}",
+    "realistic_backtest.py": "{'data', 'sys', 'pathlib', 'pandas', 'typing', 'json', 'numpy', 'datetime'}",
+    "realtime_scheduler.py": "{'sys', 'config', 'pathlib', 'threading', 'typing', 'time', 'logging', 'json', 'score_collection_system', 'signal', 'datetime'}",
+    "score_collection_system.py": "{'data', 'sys', 'config', 'pathlib', 'threading', 'typing', 'time', 'random', 'requests', 'logging', 'json', 'concurrent', 'datetime'}",
+    "setup_free_apis.py": "{'data', 'sys', 'config', 'pathlib', 'time', 'requests', 'json', 'datetime'}",
+    "setup_odds_api.py": "{'sys', 'pathlib', 'os', 'bookmaker_api', 'yaml'}",
+    "setup_soccer_data.py": "{'data', 'sys', 'csv', 'config', 'pathlib', 'time', 'requests', 'json', 'datetime'}",
+    "test_actual_search.py": "{'bs4', 'time', 'requests'}",
+    "test_advanced_filters.py": "{'data', 'sys', 'pandas', 'time', 'os'}",
+    "test_alternative_scrapers.py": "{'datetime', 'bs4', 'json', 'requests'}",
+    "test_automated_collection.py": "{'sys', 'config', 'pathlib', 'time', 'logging', 'automation', 'datetime'}",
+    "test_ballymac_acres.py": "{'sys', 'config', 'pathlib', 'logging', 'traceback', 'json', 'scrapers', 'datetime'}",
+    "test_bradley_terry_enhancement.py": "{'data', 'sys', 'models', 'config', 'pathlib', 'engine', 'logging', 'traceback', 'json', 'datetime'}",
+    "test_config_fix.py": "{'sys', 'config', 'os'}",
+    "test_config_interface.py": "{'sys', 'config', 'os', 'shutil', 'yaml', 'datetime'}",
+    "test_dashboard.py": "{'data', 'sys', 'plotly', 'pandas', 'os', 'streamlit'}",
+    "test_dashboard_complete.py": "{'data', 'sys', 'config', 'pandas', 'time', 'os', 'datetime'}",
+    "test_dashboard_fix.py": "{'data', 'sys', 'config', 'pathlib', 'requests', 'traceback'}",
+    "test_dashboard_opportunities.py": "{'data', 'pandas', 'datetime'}",
+    "test_database_integration.py": "{'data', 'sys', 'config', 'pathlib', 'logging', 'traceback', 'json', 'scrapers'}",
+    "test_enhancement_2_dashboard.py": "{'data', 'sys', 'pathlib'}",
+    "test_enhancement_4.py": "{'data', 'sys', 'pathlib', 'odds_comparison_system', 'typing', 'time', 'enhanced_odds_collection', 'logging', 'json', 'bookmaker_api', 'datetime'}",
+    "test_export_functionality.py": "{'data', 'sys', 'reportlab', 'pandas', 'time', 'os', 'tempfile', 'io', 'datetime'}",
+    "test_final_dashboard.py": "{'data', 'sys', 'pathlib'}",
+    "test_foundation.py": "{'data', 'sys', 'config', 'pathlib', 'engine', 'logging', 'datetime'}",
+    "test_greyhound_integration.py": "{'sys', 'config', 'pathlib', 'engine', 'typing', 'time', 'logging', 'json'}",
+    "test_live_updates.py": "{'data', 'sys', 'pandas', 'time', 'os', 'datetime'}",
+    "test_models.py": "{'sys', 'models', 'config', 'pathlib', 'pandas', 'logging', 'traceback', 'numpy', 'datetime'}",
+    "test_new_competition_codes.py": "{'config', 'time', 'json', 'requests'}",
+    "test_production_integration.py": "{'data', 'sys', 'models', 'config', 'pathlib', 'engine', 'logging', 'automation', 'datetime'}",
+    "test_realtime_system.py": "{'data', 'sys', 'pathlib', 'threading', 'pandas', 'time', 'dashboard', 'score_collection_system', 'realtime_scheduler', 'datetime'}",
+    "test_realtime_updates.py": "{'data', 'sys', 'config', 'pathlib', 'engine', 'logging', 'datetime'}",
+    "test_real_greyhound.py": "{'sys', 'config', 'pathlib', 'time', 'logging', 'json', 'scrapers'}",
+    "test_real_odds_scraper.py": "{'data', 'sys', 'config', 'pathlib', 'logging', 'requests', 'json', 'scrapers', 'datetime'}",
+    "test_single_fixture.py": "{'data', 'sys', 'config', 'pathlib', 'traceback', 'datetime'}",
+    "test_social_monitor.py": "{'data', 'sys', 'config', 'pathlib', 'os', 'logging', 'traceback', 'social_monitor', 'datetime'}",
+    "train_soccer_dixon_coles_model.py": "{'data', 'sys', 'pathlib', 'pandas', 'pickle', 'typing', 'math', 'json', 'scipy', 'numpy', 'datetime'}",
+    "train_soccer_simplified_model.py": "{'data', 'sys', 'pathlib', 'pandas', 'pickle', 'typing', 'json', 'numpy', 'datetime'}",
+    "train_tennis_elo_model.py": "{'data', 'sys', 'pathlib', 'pandas', 'pickle', 'typing', 'math', 'json', 'numpy', 'datetime'}",
+    "update_greyhound_data.py": "{'data', 'sys', 'models', 'pathlib', 'typing', 'time', 'logging', 'json', 'scrapers', 'yaml'}",
+    "verify_complete_real_data.py": "{'data', 'sys', 'pathlib'}",
+    "verify_real_data_switch.py": "{'data', 'sys', 'config', 'pathlib', 'json', 'datetime'}",
+    "verify_tennis_dashboard_fix.py": "{'datetime', 'sys', 'data', 'pathlib'}",
+    "verify_upcoming_opportunities.py": "{'data', 'datetime'}",
+    "automation\\greyhound_data_collector.py": "{'data', 'sys', 'config', 'pathlib', 'typing', 'time', 'logging', 'traceback', 'scrapers', 'datetime'}",
+    "automation\\scheduler.py": "{'sys', 'config', 'pathlib', 'threading', 'engine', 'typing', 'time', 'logging', 'schedule', 'traceback', 'score_collection_system', 'datetime'}",
+    "config\\logging_config.py": "{'sys', 'pathlib', 'typing', 'logging', 'json', 'datetime'}",
+    "config\\settings.py": "{'dataclasses', 'pathlib', 'typing', 'os', 'logging', 'yaml'}",
+    "config\\__init__.py": "{'logging_config', 'settings'}",
+    "dashboard\\main.py": "{'data', 'plotly', 'social_monitor', 'yaml', 'datetime', 'sys', 'config', 'time', 'streamlit', 'shutil', 'reportlab', 'threading', 'pandas', 'engine', 'copy', 'logging', 'pathlib', 'base64', 'io'}",
+    "data\\database.py": "{'pathlib', 'pandas', 'typing', 'logging', 'json', 'sqlite3', 'datetime'}",
+    "data\\greyhound_stats_dao.py": "{'typing', 'logging', 'json', 'sqlite3', 'datetime'}",
+    "engine\\core.py": "{'data', 'dataclasses', 'models', 'config', 'threading', 'engine', 'typing', 'time', 'logging', 'features', 'social_monitor', 'automation', 'scrapers', 'datetime'}",
+    "engine\\realtime_updater.py": "{'data', 'sys', 'pathlib', 'typing', 'time', 'logging', 'automation', 'datetime'}",
+    "engine\\risk_manager.py": "{'datetime', 'pandas', 'typing', 'logging'}",
+    "engine\\stake_calculator.py": "{'typing', 'numpy', 'logging'}",
+    "engine\\value_detector.py": "{'typing', 'numpy', 'logging'}",
+    "models\\base_model.py": "{'abc', 'pandas', 'pickle', 'typing', 'logging', 'json', 'numpy', 'datetime'}",
+    "scrapers\\base_scraper.py": "{'abc', 'fake_useragent', 'bs4', 'typing', 'time', 'random', 'logging', 'requests', 'json'}",
+    "scrapers\\greyhound_stats_scraper.py": "{'re', 'bs4', 'typing', 'time', 'logging', 'requests', 'urllib', 'scrapers'}",
+    "scrapers\\odds_scraper.py": "{'re', 'typing', 'logging', 'urllib', 'scrapers', 'datetime'}",
+    "social_monitor\\base_monitor.py": "{'dataclasses', 'abc', 'typing', 'time', 'logging', 'json', 'datetime'}",
+    "social_monitor\\nlp_processor.py": "{'nltk', 're', 'spacy', 'typing', 'textblob', 'logging'}",
+    "social_monitor\\reddit_monitor.py": "{'praw', 'typing', 'time', 'os', 'logging', 'nlp_processor', 'base_monitor', 'datetime'}",
+    "social_monitor\\signal_scorer.py": "{'dataclasses', 'typing', 'logging', 'base_monitor', 'numpy', 'datetime'}",
+    "social_monitor\\social_monitor.py": "{'data', 'threading', 'typing', 'time', 'logging', 'reddit_monitor', 'concurrent', 'base_monitor', 'signal_scorer', 'twitter_monitor', 'datetime'}",
+    "social_monitor\\twitter_monitor.py": "{'re', 'typing', 'time', 'os', 'logging', 'nlp_processor', 'base_monitor', 'tweepy', 'datetime'}",
+    "models\\greyhound\\bradley_terry_model.py": "{'models', 'pandas', 'typing', 'math', 'logging', 'scipy', 'numpy', 'datetime'}",
+    "models\\greyhound\\ensemble.py": "{'models', 'pandas', 'typing', 'logging', 'numpy', 'datetime'}",
+    "models\\soccer\\ensemble.py": "{'models', 'pandas', 'typing', 'logging', 'numpy', 'datetime'}",
+    "models\\soccer\\poisson_model.py": "{'models', 'pandas', 'typing', 'math', 'logging', 'scipy', 'numpy', 'datetime'}",
+    "models\\tennis\\elo_model.py": "{'models', 'pandas', 'typing', 'math', 'logging', 'numpy', 'datetime'}",
+    "models\\tennis\\ensemble.py": "{'models', 'pandas', 'typing', 'logging', 'numpy', 'datetime'}",
+    "data\\migrations\\add_greyhound_stats_tables.py": "{'data', 'sys', 'pathlib', 'logging', 'sqlite3', 'datetime'}"
+  },
+  "heavy_import_files": {
+    "backtest_models.py": [
+      "pandas",
+      "numpy"
+    ],
+    "data_quality_monitor.py": [
+      "pandas",
+      "numpy"
+    ],
+    "demo_models.py": [
+      "pandas",
+      "numpy"
+    ],
+    "generate_tennis_predictions.py": [
+      "pandas"
+    ],
+    "paper_trading.py": [
+      "pandas",
+      "numpy"
+    ],
+    "process_tennis_data.py": [
+      "pandas"
+    ],
+    "realistic_backtest.py": [
+      "pandas",
+      "numpy"
+    ],
+    "test_advanced_filters.py": [
+      "pandas"
+    ],
+    "test_dashboard.py": [
+      "streamlit",
+      "pandas",
+      "plotly"
+    ],
+    "test_dashboard_complete.py": [
+      "pandas"
+    ],
+    "test_dashboard_opportunities.py": [
+      "pandas"
+    ],
+    "test_export_functionality.py": [
+      "pandas"
+    ],
+    "test_live_updates.py": [
+      "pandas"
+    ],
+    "test_models.py": [
+      "pandas",
+      "numpy"
+    ],
+    "test_realtime_system.py": [
+      "pandas"
+    ],
+    "train_soccer_dixon_coles_model.py": [
+      "pandas",
+      "numpy",
+      "scipy"
+    ],
+    "train_soccer_simplified_model.py": [
+      "pandas",
+      "numpy"
+    ],
+    "train_tennis_elo_model.py": [
+      "pandas",
+      "numpy"
+    ],
+    "dashboard\\main.py": [
+      "streamlit",
+      "pandas",
+      "plotly"
+    ],
+    "data\\database.py": [
+      "pandas"
+    ],
+    "engine\\risk_manager.py": [
+      "pandas"
+    ],
+    "engine\\stake_calculator.py": [
+      "numpy"
+    ],
+    "engine\\value_detector.py": [
+      "numpy"
+    ],
+    "models\\base_model.py": [
+      "pandas",
+      "numpy"
+    ],
+    "social_monitor\\nlp_processor.py": [
+      "nltk",
+      "spacy",
+      "textblob"
+    ],
+    "social_monitor\\signal_scorer.py": [
+      "numpy"
+    ],
+    "models\\greyhound\\bradley_terry_model.py": [
+      "pandas",
+      "numpy",
+      "scipy"
+    ],
+    "models\\greyhound\\ensemble.py": [
+      "pandas",
+      "numpy"
+    ],
+    "models\\soccer\\ensemble.py": [
+      "pandas",
+      "numpy"
+    ],
+    "models\\soccer\\poisson_model.py": [
+      "pandas",
+      "numpy",
+      "scipy"
+    ],
+    "models\\tennis\\elo_model.py": [
+      "pandas",
+      "numpy"
+    ],
+    "models\\tennis\\ensemble.py": [
+      "pandas",
+      "numpy"
+    ]
+  },
+  "duplicates": [
+    "nltk",
+    "textblob",
+    "spacy"
+  ],
+  "heavy_imports": [
+    "nltk",
+    "spacy",
+    "plotly",
+    "pandas",
+    "textblob",
+    "scipy",
+    "streamlit",
+    "numpy"
+  ],
+  "recommendations": [
+    "Remove 3 duplicate dependencies: nltk, textblob, spacy",
+    "Consider lazy loading NLP libraries (spacy, nltk, textblob)",
+    "Move Jupyter dependencies to optional/development category"
+  ]
+}
